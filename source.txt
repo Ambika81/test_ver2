@@ -1,0 +1,7 @@
+Hello Team,
+
+This is a sample text file for demonstrating RPA and Python automation.
+You can copy its content to another file automatically.
+
+Regards,
+Ambika
